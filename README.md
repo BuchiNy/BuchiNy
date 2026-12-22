@@ -1,4 +1,4 @@
-# Mabuchi Nyirenda
+# Mabuchi Nyirenda [![committers.top badge](https://user-badge.committers.top/malawi_private/BuchiNy.svg)](https://user-badge.committers.top/malawi_private/BuchiNy)
 
 Mobile developer working mainly in Flutter and Kotlin. I also build the backend services and business logic behind the apps.
 
